@@ -2,6 +2,8 @@ from openpyxl import Workbook
 from openpyxl.styles import Font, Alignment, PatternFill, Border, Side
 from openpyxl.utils import get_column_letter
 
+import utils.transport
+import utils.session
 non_medical = [
     ("111301", "Lahore Business School", "Faculty of Management Sciences"),
     ("111302", "Lahore School of Aviation", "Faculty of Management Sciences"),
